@@ -1,0 +1,7 @@
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\bin\Debug\If Else Number Desc Function.exe.config
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\bin\Debug\If Else Number Desc Function.exe
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\bin\Debug\If Else Number Desc Function.pdb
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\obj\Debug\If Else Number Desc Function.csproj.AssemblyReference.cache
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\obj\Debug\If Else Number Desc Function.csproj.CoreCompileInputs.cache
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\obj\Debug\If Else Number Desc Function.exe
+C:\Users\sheikh Ahasunul\OneDrive\Documents\IDB\parctes\If Else Number Desc Function\obj\Debug\If Else Number Desc Function.pdb
